@@ -1,0 +1,15 @@
+.git
+.gitignore
+docker-compose.yml
+docker-compose.local.yml
+Dockerfile
+venv
+.venv
+__pycache__
+*.pyc
+*.pyo
+data/
+test/
+docs/
+uv.lock
+uv.toml
